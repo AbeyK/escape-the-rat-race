@@ -7,7 +7,7 @@ A FAANG life simulator
 You are 22. You just signed at Goggle for $190,000 a year. The offer letter
 calls it "a journey." It is a wheel.
 
-**Play:** https://abeyk.github.io/escape-the-rat-race/
+**Play:** https://abeyk.com/escape-the-rat-race/
 
 ## Ways out
 - 🏝️ **FIRE** — fill the freedom bar and quit forever (promotions raise the bar. sorry.)
